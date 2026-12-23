@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pago Bre-B - G & M Arte y Diseño</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 420px; margin: 24px auto; padding: 16px; background: #f7f7f7; color: #111827; }
+    h2 { margin-bottom: 4px; }
+    .sub { color: #4b5563; margin-top: 0; font-size: 14px; }
+    .card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 12px; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+    button { width: 100%; padding: 11px; border: 0; border-radius: 8px; font-weight: bold; cursor: pointer; margin-top: 8px; font-size: 14px; }
+    .btn-copy { background: #111827; color: #fff; }
+    .btn-wa { background: #16a34a; color: #fff; text-decoration: none; display: block; text-align: center; padding: 12px; border-radius: 8px; font-weight: bold; margin-top: 14px; }
+    .msg { font-size: 13px; color: #059669; min-height: 18px; margin-top: 6px; }
+    .note { font-size: 13px; color: #374151; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <h2>G &amp; M Arte y Diseño</h2>
+  <p class="sub">Camisetas, mugs, termos, gorras y más</p>
+  <p>Toca el botón para copiar la llave Bre-B:</p>
+
+  <div class="card">
+    <div><strong>Llave 1:</strong> @BMM3180271913</div>
+    <div>Titular: Fre***Ant****Gut******Rom*</div>
+    <button class="btn-copy" onclick="copiar('@BMM3180271913', 'm1')">Copiar @BMM3180271913</button>
+    <div id="m1" class="msg"></div>
+  </div>
+
+  <div class="card">
+    <div><strong>Llave 2:</strong> @3180271913</div>
+    <div>Titular: Fre******Gut</div>
+    <button class="btn-copy" onclick="copiar('@3180271913', 'm2')">Copiar @3180271913</button>
+    <div id="m2" class="msg"></div>
+  </div>
+
+  <p class="note">Verifica que el titular coincida antes de confirmar.</p>
+
+  <a class="btn-wa" href="https://wa.me/573180271913?text=Hola%2C%20ya%20realic%C3%A9%20el%20pago%20por%20Bre-B%20para%20G%20%26%20M%20Arte%20y%20Dise%C3%B1o.%20Adjunto%20el%20comprobante." target="_blank" rel="noopener noreferrer">
+    Enviar comprobante por WhatsApp
+  </a>
+
+  <script>
+    function copiar(texto, idMsg) {
+      navigator.clipboard.writeText(texto).then(() => {
+        document.getElementById(idMsg).textContent = '¡Copiado!';
+      }).catch(() => {
+        document.getElementById(idMsg).textContent = 'Mantén presionado para copiar.';
+      });
+    }
+  </script>
+</body>
+</html>
